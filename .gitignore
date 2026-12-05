@@ -1,0 +1,5 @@
+.env
+.venv/
+__pylance__/
+*.pyc
+Project-1/chatbot.py
